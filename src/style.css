@@ -1,0 +1,264 @@
+
+/* =================================
+   全局基础设置
+================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  background: #fffdf3;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+}
+
+/* =================================
+   游戏容器
+================================= */
+
+#app {
+  position: fixed;
+  inset: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+
+  background: radial-gradient(
+    circle at center,
+    #fffdf3 0%,
+    #f8eddf 100%
+  );
+}
+
+/* =================================
+   Phaser 游戏画布
+   强制水平、垂直居中
+================================= */
+
+#app canvas {
+  position: absolute !important;
+
+  left: 50% !important;
+  top: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
+
+  display: block;
+
+  margin: 0 !important;
+  padding: 0;
+
+  max-width: 100vw;
+  max-height: 100vh;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 12px 40px rgba(125, 99, 75, 0.13);
+}
+
+/* =================================
+   游戏帮助文字
+================================= */
+
+/* =================================
+   CG 视频覆盖层（开场/过场/通关）
+================================= */
+.cutscene-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  background: #14100e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cutscene-video {
+  width: 100vw;
+  height: 100vh;
+  object-fit: contain;
+  background: #14100e;
+}
+
+/* 结尾 CG 定格帧：平时隐藏，播完后显示最后一帧 */
+.cutscene-freeze {
+  display: none;
+  width: 100vw;
+  height: 100vh;
+  object-fit: contain;
+  background: #14100e;
+}
+
+.cutscene-freeze.is-frozen {
+  display: block;
+}
+
+.cutscene-skip {
+  position: absolute;
+  right: 2.2vw;
+  top: 3.5vh;
+  z-index: 2;
+  padding: 10px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 999px;
+  background: rgba(30, 24, 20, 0.45);
+  color: #fff;
+  font-size: 16px;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.cutscene-skip:hover {
+  background: rgba(60, 48, 40, 0.75);
+  transform: translateY(-2px);
+}
+
+/* 静音时被拦后底部淡入的「轻触开启声音」提示 */
+.cutscene-hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 9vh;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.cutscene-hint.is-visible {
+  opacity: 1;
+}
+
+.cutscene-hint span {
+  display: inline-block;
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  font-size: 15px;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  letter-spacing: 0.5px;
+}
+
+/* 结尾 CG 定格最后一帧后的选择弹窗 */
+.cutscene-end-dialog {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(20, 16, 14, 0.62);
+  font-family: "Microsoft YaHei", sans-serif;
+  animation: cutscene-dialog-in 0.4s ease both;
+}
+
+@keyframes cutscene-dialog-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 弹窗底板：半透明深色圆角面板，配浅色标题/按钮清晰可读 */
+.cutscene-end-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 52px 88px 56px;
+  border-radius: 28px;
+  background: rgba(255, 250, 240, 0.97);
+  border: 2px solid rgba(168, 117, 76, 0.55);
+  box-shadow: 0 16px 60px rgba(0, 0, 0, 0.45);
+}
+
+.cutscene-end-title {
+  color: #70452f;
+  font-size: 48px;
+  font-weight: bold;
+  text-shadow: 0 2px 2px rgba(255, 255, 255, 0.8);
+  margin-bottom: 18px;
+}
+
+.cutscene-end-desc {
+  color: #946b48;
+  font-size: 21px;
+  margin-bottom: 40px;
+}
+
+.cutscene-end-actions {
+  display: flex;
+  gap: 48px;
+}
+
+.cutscene-end-btn {
+  min-width: 180px;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(168, 117, 76, 0.92);
+  color: #fffaf0;
+  font-size: 22px;
+  font-weight: bold;
+  font-family: "Microsoft YaHei", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.cutscene-end-btn:hover {
+  background: rgba(188, 134, 91, 0.96);
+  transform: translateY(-3px);
+}
+
+.cutscene-end-exit-hint {
+  display: none;
+  margin-top: 26px;
+  color: #946b48;
+  font-size: 15px;
+}
+
+#game-help {
+  position: fixed;
+
+  left: 24px;
+  bottom: 24px;
+
+  z-index: 99999;
+
+  padding: 10px 14px;
+
+  border-radius: 8px;
+
+  background: rgba(255, 253, 243, 0.95);
+
+  color: #715c4d;
+
+  font-size: 16px;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+
+  pointer-events: none;
+}

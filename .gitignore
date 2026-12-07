@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+
+# Build output（源码仓库不提交构建产物；服务端按 README 自行 npm run build）
+dist
+dist-ssr
+
+# Local env files
+*.local
+
+# Debug / verification artifacts（开发期验证与备份，非源码）
+.verify-*/
+_backup_*/
+_test_*
+preview-*.html
+preview-*.ts
+_snap_frame.png
+_preview_snapshot.png
+_checkout*.png
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
