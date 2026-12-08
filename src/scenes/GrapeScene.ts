@@ -56,11 +56,11 @@ export class GrapeScene extends ExploreScene {
   preload() {
     this.itemKeys.forEach((key, i) => {
       if (this.textures.exists(key)) this.textures.remove(key);
-      this.load.image(key, `/images/tasks/grape-${i + 1}.png`);
+      this.load.image(key, `./images/tasks/grape-${i + 1}.png`);
     });
     const placeKey = "grape-place";
     if (this.textures.exists(placeKey)) this.textures.remove(placeKey);
-    this.load.image(placeKey, "/images/tasks/market-fruit.jpg");
+    this.load.image(placeKey, "./images/tasks/market-fruit.jpg");
   }
 
   create() {

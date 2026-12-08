@@ -23,9 +23,9 @@ export interface PhaseDef {
 
 /** 三段背景：窗外的天色随时间变化 */
 export const TIME_PHASES: PhaseDef[] = [
-  { key: "day",   label: "白天", start: 8 * 60,   image: "/images/bedroom.png" },
-  { key: "dusk",  label: "黄昏", start: 17 * 60,  image: "/images/bedroom-dusk.jpg" },
-  { key: "night", label: "夜晚", start: 22 * 60,  image: "/images/bedroom-night.jpg" }
+  { key: "day",   label: "白天", start: 8 * 60,   image: "./images/bedroom.png" },
+  { key: "dusk",  label: "黄昏", start: 17 * 60,  image: "./images/bedroom-dusk.jpg" },
+  { key: "night", label: "夜晚", start: 22 * 60,  image: "./images/bedroom-night.jpg" }
 ];
 
 const START_MINUTE = TIME_PHASES[0].start;

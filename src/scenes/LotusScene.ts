@@ -54,10 +54,10 @@ export class LotusScene extends ExploreScene {
   preload() {
     this.lotusKeys.forEach((key, i) => {
       if (this.textures.exists(key)) this.textures.remove(key);
-      this.load.image(key, `/images/tasks/lotus-${i + 1}.png`);
+      this.load.image(key, `./images/tasks/lotus-${i + 1}.png`);
     });
     if (this.textures.exists("lotus-place")) this.textures.remove("lotus-place");
-    this.load.image("lotus-place", "/images/tasks/market-vegetable.jpg");
+    this.load.image("lotus-place", "./images/tasks/market-vegetable.jpg");
   }
 
   create() {

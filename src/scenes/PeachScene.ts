@@ -57,11 +57,11 @@ export class PeachScene extends ExploreScene {
   preload() {
     this.fruitKeys.forEach((key, i) => {
       if (this.textures.exists(key)) this.textures.remove(key);
-      this.load.image(key, `/images/tasks/peach-${i + 1}.png`);
+      this.load.image(key, `./images/tasks/peach-${i + 1}.png`);
     });
     const placeKey = "peach-place";
     if (this.textures.exists(placeKey)) this.textures.remove(placeKey);
-    this.load.image(placeKey, "/images/tasks/market-fruit.jpg");
+    this.load.image(placeKey, "./images/tasks/market-fruit.jpg");
   }
 
   create() {

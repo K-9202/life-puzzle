@@ -151,28 +151,28 @@ close.setDisplaySize(48, 49);
     super("HouseSelectScene");
   }
 preload() {
-  this.load.image("page-bg", "/images/page-background.png");
-  this.load.image("page-title", "/images/page-title.png");
-  this.load.image("back-button", "/images/back-button.png");
+  this.load.image("page-bg", "./images/page-background.png");
+  this.load.image("page-title", "./images/page-title.png");
+  this.load.image("back-button", "./images/back-button.png");
   // 手绘风弹窗素材
 this.load.image(
   "popup-bg",
-  "/images/popup-bg.png"
+  "./images/popup-bg.png"
 );
 
 this.load.image(
   "popup-close",
-  "/images/popup-close.png"
+  "./images/popup-close.png"
 );
 // 三套房型大图预览
-this.load.image("house-a", "/images/house-a.jpg");
-this.load.image("house-b", "/images/house-b.png");
-this.load.image("house-c", "/images/house-c.png");
+this.load.image("house-a", "./images/house-a.jpg");
+this.load.image("house-b", "./images/house-b.png");
+this.load.image("house-c", "./images/house-c.png");
   // 三套房型图片
-  this.load.image("house-A", "/images/house-A.png");
-this.load.image("house-S", "/images/house-S.png");
-this.load.image("house-D", "/images/house-D.png");
-  this.load.image("confirm-button", "/images/confirm-button.png");
+  this.load.image("house-A", "./images/house-A.png");
+this.load.image("house-S", "./images/house-S.png");
+this.load.image("house-D", "./images/house-D.png");
+  this.load.image("confirm-button", "./images/confirm-button.png");
 }
 
  

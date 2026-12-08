@@ -57,10 +57,10 @@ export class CucumberScene extends ExploreScene {
   preload() {
     this.cukeKeys.forEach((key, i) => {
       if (this.textures.exists(key)) this.textures.remove(key);
-      this.load.image(key, `/images/tasks/cucumber-${i + 1}.png`);
+      this.load.image(key, `./images/tasks/cucumber-${i + 1}.png`);
     });
     if (this.textures.exists("cuke-place")) this.textures.remove("cuke-place");
-    this.load.image("cuke-place", "/images/tasks/market-vegetable.jpg");
+    this.load.image("cuke-place", "./images/tasks/market-vegetable.jpg");
   }
 
   create() {

@@ -54,10 +54,10 @@ export class TomatoScene extends ExploreScene {
   preload() {
     this.tomatoKeys.forEach((key, i) => {
       if (this.textures.exists(key)) this.textures.remove(key);
-      this.load.image(key, `/images/tasks/tomato-${i + 1}.png`);
+      this.load.image(key, `./images/tasks/tomato-${i + 1}.png`);
     });
     if (this.textures.exists("tomato-place")) this.textures.remove("tomato-place");
-    this.load.image("tomato-place", "/images/tasks/market-vegetable.jpg");
+    this.load.image("tomato-place", "./images/tasks/market-vegetable.jpg");
   }
 
   create() {

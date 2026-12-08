@@ -134,7 +134,7 @@ onAllTasksDone(() => {
   // 停留 1.5 秒让玩家看清主页面，再黑屏播结尾 CG；播完定格最后一帧弹窗
   window.setTimeout(() => {
     cutscene.play({
-      src: "/video/ending.mp4",
+      src: "./video/ending.mp4",
       endDialog: true,
       freezeAt: 10,
       onDone: () => game.scene.start("HomeScene")

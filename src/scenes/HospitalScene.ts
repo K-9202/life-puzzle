@@ -150,7 +150,7 @@ export class HospitalScene extends ExploreScene {
   preload() {
     this.keys.forEach((key, i) => {
       if (this.textures.exists(key)) this.textures.remove(key);
-      this.load.image(key, "/images/hospital/" + this.steps[i].file);
+      this.load.image(key, "./images/hospital/" + this.steps[i].file);
     });
   }
 
@@ -316,7 +316,7 @@ export class HospitalScene extends ExploreScene {
       this.receiptInToolbar = true;
       this.receiptHanded = false;
       this.hud?.setToolbarItems([
-        { id: "receipt", label: "取药凭条", image: "/images/hospital/receipt.png" }
+        { id: "receipt", label: "取药凭条", image: "./images/hospital/receipt.png" }
       ]);
       this.hud?.showToast("取药凭条已放入右侧工具栏。");
     }
@@ -364,7 +364,7 @@ export class HospitalScene extends ExploreScene {
     // 需要递小票的步骤，让工具栏里的凭证轻微呼吸提示
     if (this.receiptInToolbar) {
       this.hud?.setToolbarItems(
-        [{ id: "receipt", label: "取药凭条", image: "/images/hospital/receipt.png" }],
+        [{ id: "receipt", label: "取药凭条", image: "./images/hospital/receipt.png" }],
         s.requireTool === "receipt" && !this.receiptHanded ? ["receipt"] : []
       );
     }

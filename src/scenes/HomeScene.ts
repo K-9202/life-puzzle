@@ -44,9 +44,9 @@ export class HomeScene extends ExploreScene {
   // =====================================
 
   preload() {
-    this.load.image("room-day", "/images/bedroom.png");
-    this.load.image("room-dusk", "/images/bedroom-dusk.jpg");
-    this.load.image("room-night", "/images/bedroom-night.jpg");
+    this.load.image("room-day", "./images/bedroom.png");
+    this.load.image("room-dusk", "./images/bedroom-dusk.jpg");
+    this.load.image("room-night", "./images/bedroom-night.jpg");
   }
 
   // =====================================
@@ -602,11 +602,11 @@ private startRoomLabelPulse(): void {
       cancelText: "菜市场",
       confirmText: "医院",
       onCancel: () => cutscene.play({
-        src: "/video/transition.mp4",
+        src: "./video/transition.mp4",
         onDone: () => this.scene.start("MarketScene", { view: "overview", from: "HomeScene" })
       }),
       onConfirm: () => cutscene.play({
-        src: "/video/transition.mp4",
+        src: "./video/transition.mp4",
         onDone: () => this.scene.start("HospitalScene", { from: "HomeScene" })
       })
     });

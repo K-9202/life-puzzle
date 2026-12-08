@@ -12,8 +12,8 @@ export class EndScene extends Phaser.Scene {
   }
 
   preload() {
-    this.load.image("end-bg", "/images/page-background.png");
-    this.load.image("end-btn", "/images/confirm-button.png");
+    this.load.image("end-bg", "./images/page-background.png");
+    this.load.image("end-btn", "./images/confirm-button.png");
   }
 
   create() {

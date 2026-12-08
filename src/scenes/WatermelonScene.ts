@@ -57,11 +57,11 @@ export class WatermelonScene extends ExploreScene {
   preload() {
     this.fruitKeys.forEach((key) => {
       if (this.textures.exists(key)) this.textures.remove(key);
-      this.load.image(key, `/images/tasks/${key}.png`);
+      this.load.image(key, `./images/tasks/${key}.png`);
     });
     const placeKey = "watermelon-place";
     if (this.textures.exists(placeKey)) this.textures.remove(placeKey);
-    this.load.image(placeKey, "/images/tasks/market-fruit.jpg");
+    this.load.image(placeKey, "./images/tasks/market-fruit.jpg");
   }
 
   create() {

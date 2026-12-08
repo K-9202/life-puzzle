@@ -54,10 +54,10 @@ export class RadishScene extends ExploreScene {
   preload() {
     this.radishKeys.forEach((key, i) => {
       if (this.textures.exists(key)) this.textures.remove(key);
-      this.load.image(key, `/images/tasks/radish-${i + 1}.png`);
+      this.load.image(key, `./images/tasks/radish-${i + 1}.png`);
     });
     if (this.textures.exists("radish-place")) this.textures.remove("radish-place");
-    this.load.image("radish-place", "/images/tasks/market-vegetable.jpg");
+    this.load.image("radish-place", "./images/tasks/market-vegetable.jpg");
   }
 
   create() {

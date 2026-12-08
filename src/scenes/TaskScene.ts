@@ -150,14 +150,14 @@ export class TaskScene extends ExploreScene {
     if (this.textures.exists(this.placeKey)) this.textures.remove(this.placeKey);
 
     // 拆分图：放一张就显示一张；没放也不影响（load 失败不会崩）
-    this.load.image(this.detailKey, "/images/tasks/" + task.image);
+    this.load.image(this.detailKey, "./images/tasks/" + task.image);
     this.load.image(this.placeKey, placeBackground(task.place));
 
     // Wi-Fi 任务：6 张过程图单独加载，避免和通用详情图共用 key
     if (this.taskIndex === 0) {
       this.wifiImageKeys.forEach((key, i) => {
         if (this.textures.exists(key)) this.textures.remove(key);
-        this.load.image(key, "/images/tasks/wifi-step-0" + (i + 1) + ".jpg");
+        this.load.image(key, "./images/tasks/wifi-step-0" + (i + 1) + ".jpg");
       });
     }
   }

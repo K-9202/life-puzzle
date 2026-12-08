@@ -16,10 +16,10 @@ export class StartScene extends Phaser.Scene {
 
   preload() {
     // 背景图：已清理原按钮位置，避免按钮移动时出现重影
-    this.load.image("start-background", "/images/start-screen-clean.png");
+    this.load.image("start-background", "./images/start-screen-clean.png");
 
     // 从原始启动图中分离出来的按钮，保留原来的颜色、文字和形状
-    this.load.image("start-button", "/images/start-button.png");
+    this.load.image("start-button", "./images/start-button.png");
    
   }
 
@@ -133,7 +133,7 @@ this.button.setDepth(2);
     this.hitArea.disableInteractive();
 
     cutscene.play({
-      src: "/video/intro.mp4",
+      src: "./video/intro.mp4",
       onDone: () => {
         this.button.setVisible(true);
         this.hitArea.setInteractive({ useHandCursor: true });

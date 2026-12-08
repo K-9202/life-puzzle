@@ -196,7 +196,7 @@ export class ProcessTaskScene extends ExploreScene {
     config.steps.forEach((s, i) => {
       const key = this.keys[i];
       if (this.textures.exists(key)) this.textures.remove(key);
-      this.load.image(key, "/images/process/" + s.file);
+      this.load.image(key, "./images/process/" + s.file);
       // 带外景的步骤图：额外加载黄昏 / 夜晚版本，按主页面时间切换窗外天色
       if (TIME_AWARE_STEP_FILES.has(s.file)) {
         const base = s.file.replace(/\.[^.]+$/, "");
@@ -205,35 +205,35 @@ export class ProcessTaskScene extends ExploreScene {
         const nk = this.phaseKeys.night[i];
         if (this.textures.exists(dk)) this.textures.remove(dk);
         if (this.textures.exists(nk)) this.textures.remove(nk);
-        this.load.image(dk, "/images/process/" + base + "-dusk" + ext);
-        this.load.image(nk, "/images/process/" + base + "-night" + ext);
+        this.load.image(dk, "./images/process/" + base + "-dusk" + ext);
+        this.load.image(nk, "./images/process/" + base + "-night" + ext);
       }
     });
     // 倾倒动效素材：用户自己抠好的透明瓶子 PNG
     if (!this.textures.exists("pour-bottle")) {
-      this.load.image("pour-bottle", "/images/tools/drain-cleaner-bottle.png");
+      this.load.image("pour-bottle", "./images/tools/drain-cleaner-bottle.png");
     }
     // 擦拭素材：清理变质食物末步可拖动的喷壶 / 抹布
     if (!this.textures.exists("spoiled-rag")) {
-      this.load.image("spoiled-rag", "/images/process/spoiled-rag.png");
+      this.load.image("spoiled-rag", "./images/process/spoiled-rag.png");
     }
     if (!this.textures.exists("spoiled-spray")) {
-      this.load.image("spoiled-spray", "/images/process/spoiled-spray.png");
+      this.load.image("spoiled-spray", "./images/process/spoiled-spray.png");
     }
     if (!this.textures.exists("spoiled-mist")) {
-      this.load.image("spoiled-mist", "/images/process/spoiled-mist.png");
+      this.load.image("spoiled-mist", "./images/process/spoiled-mist.png");
     }
     // 洗花洒：透明小苏打盒 / 牙刷，用于拖入倾倒与手势跟随动效
     if (!this.textures.exists("shower-soda")) {
-      this.load.image("shower-soda", "/images/process/shower-baking-soda-cut.png");
+      this.load.image("shower-soda", "./images/process/shower-baking-soda-cut.png");
     }
     if (!this.textures.exists("shower-brush")) {
-      this.load.image("shower-brush", "/images/process/shower-brush-cut.png");
+      this.load.image("shower-brush", "./images/process/shower-brush-cut.png");
     }
     // 切菜互动素材：生菜/番茄/肉 整块与切好的透明 PNG + 菜刀
     ["cut-lettuce", "cut-lettuce-done", "cut-tomato", "cut-tomato-done",
      "cut-meat", "cut-meat-done", "cut-knife", "cut-knife-green"].forEach((key) => {
-      if (!this.textures.exists(key)) this.load.image(key, "/images/process/" + key + ".png");
+      if (!this.textures.exists(key)) this.load.image(key, "./images/process/" + key + ".png");
     });
     // 清理冰箱：九样可拖食物的透明素材
     config.steps.forEach((s) => {

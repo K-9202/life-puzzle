@@ -54,10 +54,10 @@ export class PumpkinScene extends ExploreScene {
   preload() {
     this.pumpkinKeys.forEach((key, i) => {
       if (this.textures.exists(key)) this.textures.remove(key);
-      this.load.image(key, `/images/tasks/pumpkin-${i + 1}.png`);
+      this.load.image(key, `./images/tasks/pumpkin-${i + 1}.png`);
     });
     if (this.textures.exists("pumpkin-place")) this.textures.remove("pumpkin-place");
-    this.load.image("pumpkin-place", "/images/tasks/market-vegetable.jpg");
+    this.load.image("pumpkin-place", "./images/tasks/market-vegetable.jpg");
   }
 
   create() {

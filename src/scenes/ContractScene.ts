@@ -20,26 +20,26 @@ export class ContractScene extends Phaser.Scene {
     // 合同背景（包含全部合同文字）
     this.load.image(
       "contract-bg",
-      "/images/contract-bg.png"
+      "./images/contract-bg.png"
     );
 
     // 按钮素材
     this.load.image(
       "confirm-button",
-      "/images/confirm-button.png"
+      "./images/confirm-button.png"
     );
 
     this.load.image(
       "back-button",
-      "/images/back-button.png"
+      "./images/back-button.png"
     );
     this.load.image(
   "popup-bg",
-  "/images/popup-bg.png"
+  "./images/popup-bg.png"
 );
   this.load.image(
   "popup-close",
-  "/images/popup-close.png"
+  "./images/popup-close.png"
 );
   }
 
@@ -350,7 +350,7 @@ layer.add(buttonText);
   // 点击开启新生活：先播入住 CG，播完再进主页面（点击手势内播放，保证有声）
   button.on("pointerdown", () => {
     cutscene.play({
-      src: "/video/move-in.mp4",
+      src: "./video/move-in.mp4",
       onDone: () => this.scene.start("HomeScene")
     });
   });

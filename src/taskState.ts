@@ -94,12 +94,12 @@ export function getDoneCount(): number {
 /** 地点对应的现成场景背景（拆分图没放时的兜底） */
 export function placeBackground(place: TaskPlace): string {
   switch (place) {
-    case "kitchen": return "/images/kitchen.png";
-    case "bathroom": return "/images/bathroom.jpg";
-    case "bedroom": return "/images/bedroom-detail.jpg";
-    case "market": return "/images/task-market.png";
-    case "hospital": return "/images/task-hospital.png";
-    default: return "/images/bedroom.png";
+    case "kitchen": return "./images/kitchen.png";
+    case "bathroom": return "./images/bathroom.jpg";
+    case "bedroom": return "./images/bedroom-detail.jpg";
+    case "market": return "./images/task-market.png";
+    case "hospital": return "./images/task-hospital.png";
+    default: return "./images/bedroom.png";
   }
 }
 

@@ -77,12 +77,12 @@ export class RoomDetailScene extends ExploreScene {
   preload() {
     this.load.image(
       this.imageKey,
-      "/images/" + this.imagePath
+      "./images/" + this.imagePath
     );
     // 厨房随主页面时间变化：额外加载黄昏/夜晚两张背景
     if (this.scene.key === "KitchenScene") {
-      this.load.image("kitchen-dusk", "/images/kitchen-dusk.jpg");
-      this.load.image("kitchen-night", "/images/kitchen-night.jpg");
+      this.load.image("kitchen-dusk", "./images/kitchen-dusk.jpg");
+      this.load.image("kitchen-night", "./images/kitchen-night.jpg");
     }
   }
 

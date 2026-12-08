@@ -41,9 +41,9 @@ export class MarketScene extends ExploreScene {
     this.marketKeys.forEach((key) => {
       if (this.textures.exists(key)) this.textures.remove(key);
     });
-    this.load.image(this.marketKeys[0], "/images/task-market.png");
-    this.load.image(this.marketKeys[1], "/images/tasks/market-fruit.jpg");
-    this.load.image(this.marketKeys[2], "/images/tasks/market-vegetable.jpg");
+    this.load.image(this.marketKeys[0], "./images/task-market.png");
+    this.load.image(this.marketKeys[1], "./images/tasks/market-fruit.jpg");
+    this.load.image(this.marketKeys[2], "./images/tasks/market-vegetable.jpg");
   }
 
   create() {

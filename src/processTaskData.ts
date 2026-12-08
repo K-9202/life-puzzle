@@ -183,43 +183,43 @@ export const TOOL_ITEMS: Record<string, {
 }> = {
   battery: {
     label: "新电池",
-    image: "/images/tools/battery.png",
+    image: "./images/tools/battery.png",
     missText: "要把电池拖进空槽里。",
     successText: "电池装进去了。"
   },
   "drain-cleaner": {
     label: "管道疏通剂",
-    image: "/images/tools/drain-cleaner.jpg",
+    image: "./images/tools/drain-cleaner.jpg",
     missText: "要把疏通剂倒进地漏口。",
     successText: "疏通剂倒进去了。"
   },
   "drain-snake": {
     label: "管道疏通器",
-    image: "/images/tools/drain-snake.png",
+    image: "./images/tools/drain-snake.png",
     missText: "要把疏通器伸进管道口。",
     successText: "疏通器伸进去了。"
   },
   ladder: {
     label: "梯子",
-    image: "/images/tools/ladder.png",
+    image: "./images/tools/ladder.png",
     missText: "要把梯子架到灯下面。",
     successText: "梯子架好了。"
   },
   screwdriver: {
     label: "螺丝刀",
-    image: "/images/tools/screwdriver.png",
+    image: "./images/tools/screwdriver.png",
     missText: "要用螺丝刀拧开。",
     successText: "拧开了。"
   },
   gloves: {
     label: "绝缘手套",
-    image: "/images/tools/gloves.png",
+    image: "./images/tools/gloves.png",
     missText: "要先戴好绝缘手套。",
     successText: "手套戴好了。"
   },
   knife: {
     label: "菜刀",
-    image: "/images/process/cut-knife.png",
+    image: "./images/process/cut-knife.png",
     missText: "要按住菜刀划过食材。",
     successText: "切好了。"
   }
@@ -231,15 +231,15 @@ export const TOOL_ITEMS: Record<string, {
  * x/y 是【中心点】、w/h 是显示尺寸，均为 1534×866 原图像素，由图像差分测得。
  */
 export const FRIDGE_FOODS: FridgeFoodItem[] = [
-  { id: "jam", label: "果酱", image: "/images/process/fridge-jam.png", key: "fridge-jam", x: 68, y: 234, w: 120, h: 252 },
-  { id: "drink", label: "饮料", image: "/images/process/fridge-drink.png", key: "fridge-drink", x: 75, y: 450, w: 117, h: 220 },
-  { id: "milk-bottle", label: "牛奶", image: "/images/process/fridge-milk-bottle.png", key: "fridge-milk-bottle", x: 60, y: 654, w: 105, h: 228 },
-  { id: "salad", label: "蔬菜盒", image: "/images/process/fridge-salad.png", key: "fridge-salad", x: 430, y: 340, w: 190, h: 105 },
-  { id: "honey", label: "蜂蜜", image: "/images/process/fridge-honey.png", key: "fridge-honey", x: 670, y: 330, w: 105, h: 180 },
-  { id: "milk-carton", label: "牛奶盒", image: "/images/process/fridge-milk-carton.png", key: "fridge-milk-carton", x: 830, y: 330, w: 105, h: 165 },
-  { id: "grapes", label: "葡萄", image: "/images/process/fridge-grapes.png", key: "fridge-grapes", x: 700, y: 570, w: 175, h: 109 },
-  { id: "eggs", label: "鸡蛋", image: "/images/process/fridge-eggs.png", key: "fridge-eggs", x: 900, y: 580, w: 153, h: 105 },
-  { id: "meat", label: "生肉", image: "/images/process/fridge-meat.png", key: "fridge-meat", x: 450, y: 700, w: 235, h: 118 }
+  { id: "jam", label: "果酱", image: "./images/process/fridge-jam.png", key: "fridge-jam", x: 68, y: 234, w: 120, h: 252 },
+  { id: "drink", label: "饮料", image: "./images/process/fridge-drink.png", key: "fridge-drink", x: 75, y: 450, w: 117, h: 220 },
+  { id: "milk-bottle", label: "牛奶", image: "./images/process/fridge-milk-bottle.png", key: "fridge-milk-bottle", x: 60, y: 654, w: 105, h: 228 },
+  { id: "salad", label: "蔬菜盒", image: "./images/process/fridge-salad.png", key: "fridge-salad", x: 430, y: 340, w: 190, h: 105 },
+  { id: "honey", label: "蜂蜜", image: "./images/process/fridge-honey.png", key: "fridge-honey", x: 670, y: 330, w: 105, h: 180 },
+  { id: "milk-carton", label: "牛奶盒", image: "./images/process/fridge-milk-carton.png", key: "fridge-milk-carton", x: 830, y: 330, w: 105, h: 165 },
+  { id: "grapes", label: "葡萄", image: "./images/process/fridge-grapes.png", key: "fridge-grapes", x: 700, y: 570, w: 175, h: 109 },
+  { id: "eggs", label: "鸡蛋", image: "./images/process/fridge-eggs.png", key: "fridge-eggs", x: 900, y: 580, w: 153, h: 105 },
+  { id: "meat", label: "生肉", image: "./images/process/fridge-meat.png", key: "fridge-meat", x: 450, y: 700, w: 235, h: 118 }
 ];
 
 /** 任务索引 → 流程配置（索引对应 taskState.ts 的 TASKS） */
@@ -347,8 +347,8 @@ export const PROCESS_TASKS: Record<number, ProcessTask> = {
               label: "生肉", board: "raw", boardX: 1310, boardY: 510 }
           ],
           knives: [
-            { id: "knife-raw", label: "生食刀", key: "cut-knife", image: "/images/tools/cut-knife.png", board: "raw" },
-            { id: "knife-cooked", label: "熟食刀", key: "cut-knife-green", image: "/images/tools/knife-green.png", board: "cooked" }
+            { id: "knife-raw", label: "生食刀", key: "cut-knife", image: "./images/tools/cut-knife.png", board: "raw" },
+            { id: "knife-cooked", label: "熟食刀", key: "cut-knife-green", image: "./images/tools/knife-green.png", board: "cooked" }
           ],
           boards: {
             raw:   { x: 1140, y: 320, w: 340, h: 390 },

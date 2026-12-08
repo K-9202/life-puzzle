@@ -54,10 +54,10 @@ export class PotatoScene extends ExploreScene {
   preload() {
     this.potatoKeys.forEach((key, i) => {
       if (this.textures.exists(key)) this.textures.remove(key);
-      this.load.image(key, `/images/tasks/potato-${i + 1}.png`);
+      this.load.image(key, `./images/tasks/potato-${i + 1}.png`);
     });
     if (this.textures.exists("potato-place")) this.textures.remove("potato-place");
-    this.load.image("potato-place", "/images/tasks/market-vegetable.jpg");
+    this.load.image("potato-place", "./images/tasks/market-vegetable.jpg");
   }
 
   create() {

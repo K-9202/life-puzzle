@@ -211,7 +211,7 @@ const CSS = `
 .ghud__dlgbar.is-instant{transform:none!important;opacity:1!important}
 .ghud__dlgbar.is-instant .ghud__dlgbar-avatar,.ghud__dlgbar.is-instant .ghud__dlgbar-speaker,.ghud__dlgbar.is-instant .ghud__dlgbar-text,.ghud__dlgbar.is-instant .ghud__dlgbar-options{opacity:1!important;transform:none!important;transition:none!important;transition-delay:0s!important}
 /* 左侧圆形头像 */
-.ghud__dlgbar-avatar{width:5.4cqw;height:5.4cqw;flex:0 0 auto;border-radius:50%;background-size:cover;background-position:center;background-image:url('/images/auntie-avatar.png');border:.22cqw solid rgba(168,196,150,.92);box-shadow:0 4px 14px rgba(90,70,50,.18)}
+.ghud__dlgbar-avatar{width:5.4cqw;height:5.4cqw;flex:0 0 auto;border-radius:50%;background-size:cover;background-position:center;background-image:url('../images/auntie-avatar.png');border:.22cqw solid rgba(168,196,150,.92);box-shadow:0 4px 14px rgba(90,70,50,.18)}
 .ghud__dlgbar-main{flex:1;min-width:0}
 /* 叶子形状名牌 */
 .ghud__dlgbar-speaker{display:inline-block;font-size:1cqw;color:#4A6B47;letter-spacing:.08cqw;padding:.25cqw 1.1cqw;margin:0 0 .45cqw;background:rgba(214,233,204,.92);border:1px solid rgba(150,180,138,.8);border-radius:100% 10px 100% 10px;transform:rotate(-2deg);font-family:"Yuanti SC","幼圆","YouYuan","Microsoft YaHei",sans-serif}

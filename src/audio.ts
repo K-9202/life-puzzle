@@ -283,7 +283,7 @@ class AudioManager {
   private startMusic(): void {
     if (this.musicStarted || !this.ctx || !this.musicGain) return;
     this.musicStarted = true;
-    const el = new Audio("/audio/bgm.mp3");
+    const el = new Audio("./audio/bgm.mp3");
     el.loop = true;
     el.preload = "auto";
     try {
@@ -305,7 +305,7 @@ class AudioManager {
     const existing = this.ambientFileNodes.get(name);
     if (existing) return existing;
     const ctx = this.ctx!;
-    const el = new Audio(`/audio/${name}-ambient.mp3`);
+    const el = new Audio(`./audio/${name}-ambient.mp3`);
     el.loop = true;
     el.preload = "auto";
     const gain = ctx.createGain();
